@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>元气设计作品集 | 跨媒介创作者</title>
+    <meta name="description" content="元气满满的设计打工人，喜欢用色彩传递快乐。3年UI/插画双修，擅长年轻化视觉设计。">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">作品集</span>
+                <span class="logo-dot">●</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#about" class="nav-link">关于我</a></li>
+                <li><a href="#portfolio" class="nav-link">作品展示</a></li>
+                <li><a href="#skills" class="nav-link">技能专长</a></li>
+                <li><a href="#contact" class="nav-link">联系我</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页/英雄区 -->
+    <section id="home" class="hero">
+        <div class="particles-container" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">元气可爱风格网页作品集</h1>
+            <p class="hero-subtitle">跨媒介创作者 | 设计作品集</p>
+            <div class="hero-featured">
+                <div class="featured-work">
+                    <div class="work-preview"></div>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('portfolio')">查看作品</button>
+                <button class="btn-secondary" onclick="scrollToSection('contact')">联系我</button>
+            </div>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="粉发猫耳少女-fa183a5d-9f48-4f93-93e8-93d3615d502b.png" alt="元气设计作品" class="character-image">
+                </div>
+                <div class="about-text">
+                    <div class="text-block">
+                        <h3>姓名</h3>
+                        <p>快乐打工人</p>
+                    </div>
+                    <div class="text-block">
+                        <h3>专业背书</h3>
+                        <p>3年UI/插画双修，服务多个互联网初创品牌，擅长<strong class="highlight">年轻化设计</strong></p>
+                    </div>
+                    <div class="text-block">
+                        <h3>小众爱好</h3>
+                        <p>喜欢画<strong class="highlight">Q版头像</strong>、收集可爱贴纸、周末去市集摆摊卖插画周边</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示区 -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">作品展示</h2>
+            <div class="portfolio-filters">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="ui">UI设计</button>
+                    <button class="filter-btn" data-filter="illustration">插画</button>
+                    <button class="filter-btn" data-filter="branding">品牌设计</button>
+                    <button class="filter-btn" data-filter="video">视频</button>
+                </div>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid"><i class="fas fa-th"></i></button>
+                    <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- 作品卡片将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能专长 -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">技能专长</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-figma"></i></div>
+                    <h3>UI/UX设计</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar-skill" data-progress="90">
+                            <div class="progress-fill-skill"></div>
+                        </div>
+                        <span class="progress-text">90%</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>插画设计</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar-skill" data-progress="85">
+                            <div class="progress-fill-skill"></div>
+                        </div>
+                        <span class="progress-text">85%</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-palette"></i></div>
+                    <h3>品牌设计</h3>
+                    <div class="skill-progress">
+                        <div class="progress-bar-skill" data-progress="80">
+                            <div class="progress-fill-skill"></div>
+                        </div>
+                        <span class="progress-text">80%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">随时找我玩～</h2>
+            <div class="contact-content">
+                <div class="contact-columns">
+                    <div class="contact-column">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-text">
+                                <span class="contact-label">邮箱</span>
+                                <span class="contact-value">hello@designer.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-text">
+                                <span class="contact-label">电话</span>
+                                <span class="contact-value">+86 138 0000 0000</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-weixin"></i>
+                            <div class="contact-text">
+                                <span class="contact-label">微信</span>
+                                <span class="contact-value">designer-wechat</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-column">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-text">
+                                <span class="contact-label">位置</span>
+                                <span class="contact-value">中国，北京</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="contact-text">
+                                <span class="contact-label">教育背景</span>
+                                <span class="contact-value">清华大学美术学院</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-palette"></i>
+                            <div class="contact-text">
+                                <span class="contact-label">专业</span>
+                                <span class="contact-value">视觉传达</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+
+                    <div class="self-evaluation">
+                        <h4>自我评价</h4>
+                        <p>作为一名热爱设计的创作者，我始终秉持着"用设计传递快乐"的理念。拥有3年UI/插画设计经验，擅长将复杂需求转化为简洁美观的视觉方案。工作中注重细节，追求完美，能够快速理解客户需求并提供创新解决方案。期待与您合作，共同创造美好的设计作品！
+                        </p>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-heart"></i>
+                        给我点赞
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-nav">
+                <a href="#home">回到顶部</a>
+                <a href="#about">关于我</a>
+                <a href="#portfolio">作品展示</a>
+                <a href="#contact">联系我</a>
+            </div>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">设计作品集</span>
+                    <span class="logo-dot">●</span>
+                </div>
+                <p class="copyright">© 2024 跨媒介创作者 | 设计作品集</p>
+            </div>
+            <div class="footer-slogan">
+                <p>持续输出设计作品，等你一起创造美好～</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
